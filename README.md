@@ -33,7 +33,9 @@ A mobile web app for Lieferoo, a fictional food delivery app in Korea, so that a
 git clone https://github.com/Bushra-491/Lieferoo
 cd Lieferoo
 pip install -r requirements.txt
-export DATABASE_URL="[your Neon connection string]"
+# Create a free PostgreSQL database on Neon (https://neon.tech)
+# and paste its connection string below
+export DATABASE_URL="postgresql://USER:PASSWORD@HOST/DBNAME?sslmode=require"
 python api/app.py     # API on http://localhost:5000
 ```
 
